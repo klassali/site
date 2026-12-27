@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://klassali.fr/sitemap.xml

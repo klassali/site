@@ -100,3 +100,39 @@ h2 { font-size: clamp(26px, 3.4vw, 38px); letter-spacing: -.02em; line-height: 1
 .texte td.chiffre, .texte th.chiffre { text-align: right; white-space: nowrap; }
 .texte .note { font-size: 14px; color: var(--doux); }
 @media (max-width: 560px) { .texte table { font-size: 14px; } .texte th, .texte td { padding: 7px 8px; } }
+
+/* page Tarifs */
+.formules { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.formule { background: var(--carte); border: 1px solid var(--ligne); border-radius: var(--rayon); padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+.formule.avant { border-color: rgba(96, 165, 250, .55); }
+.formule h3 { margin: 0; font-size: 22px; }
+.formule .postes { color: var(--doux); font-size: 15px; margin: -4px 0 4px; }
+.prix { font-size: 42px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; }
+.prix small { font-size: 16px; color: var(--doux); font-weight: 600; letter-spacing: 0; }
+.projets-compris { font-weight: 700; }
+.formule .bouton { justify-content: center; margin-top: 6px; }
+.formule .ou { border-top: 1px dashed var(--ligne); margin-top: 10px; padding-top: 14px; display: flex; flex-direction: column; gap: 8px; }
+.formule .ou .prix { font-size: 26px; }
+.formule .ou .prix small { font-size: 14px; }
+.note-petite { font-size: 14px; color: var(--doux); }
+.coches { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 28px; }
+.coches li { margin: 0 0 8px; padding-left: 26px; position: relative; color: var(--doux); break-inside: avoid; }
+.coches li::before { content: "✓"; position: absolute; left: 0; color: var(--vert); font-weight: 800; }
+.coches li b { color: var(--texte); }
+.packs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; max-width: 640px; }
+.pack { background: var(--nuit-2); border: 1px solid var(--ligne); border-radius: var(--rayon); padding: 20px 22px; }
+.pack b { font-size: 20px; }
+.pack .prix { font-size: 30px; margin-top: 4px; }
+@media (max-width: 760px) { .formules, .packs { grid-template-columns: 1fr; } .coches { columns: 1; } }
+
+/* questions fréquentes */
+.faq { max-width: 820px; }
+.faq details { background: var(--nuit-2); border: 1px solid var(--ligne); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+.faq summary { cursor: pointer; font-weight: 700; }
+.faq details p { color: var(--doux); margin: 10px 0 0; }
+.accroche.courte { padding: 64px 0 24px; }
+.accroche.courte h1 { max-width: 22ch; }
+
+.etapes.quatre { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 900px) { .etapes.quatre { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .etapes.quatre { grid-template-columns: 1fr; } }
