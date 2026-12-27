@@ -92,3 +92,11 @@ h2 { font-size: clamp(26px, 3.4vw, 38px); letter-spacing: -.02em; line-height: 1
 
 /* capture de téléphone */
 .telephone { max-width: 290px; margin: 0 auto; border: 10px solid #020617; border-radius: 38px; overflow: hidden; box-shadow: 0 30px 70px rgba(0, 0, 0, .5), 0 0 0 1px var(--ligne); background: #020617; }
+
+/* tableaux des pages de texte (formules, projets compris) */
+.texte table { width: 100%; border-collapse: collapse; margin: 14px 0 18px; font-size: 15px; }
+.texte th, .texte td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--ligne); color: #c9d1e1; vertical-align: top; }
+.texte th { color: var(--texte); font-weight: 700; background: var(--nuit-2); }
+.texte td.chiffre, .texte th.chiffre { text-align: right; white-space: nowrap; }
+.texte .note { font-size: 14px; color: var(--doux); }
+@media (max-width: 560px) { .texte table { font-size: 14px; } .texte th, .texte td { padding: 7px 8px; } }
